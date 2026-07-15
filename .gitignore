@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes
+qdrant_data/
+redis_data/
+grafana_data/
+.hf_cache/
+
+# Models (root-level, no longer used - moved to bge-services)
+/models/
+
+# bge-services (model files & runtime data)
+bge-services/models/
+bge-services/data/

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "pat_001",
+    "name": "张先生",
+    "age": 45,
+    "gender": "男",
+    "medical_history": ["腰椎间盘突出", "慢性胃炎"],
+    "allergies": ["青霉素"],
+    "recent_visits": [
+      {"date": "2025-12-15", "complaint": "腰痛加重", "diagnosis": "肾虚腰痛"},
+      {"date": "2025-11-02", "complaint": "胃脘不适", "diagnosis": "脾胃虚弱"}
+    ],
+    "current_prescriptions": ["六味地黄丸", "香砂养胃丸"]
+  },
+  {
+    "id": "pat_002",
+    "name": "李女士",
+    "age": 32,
+    "gender": "女",
+    "medical_history": ["过敏性鼻炎", "月经不调"],
+    "allergies": [],
+    "recent_visits": [
+      {"date": "2026-01-05", "complaint": "月经延后，量少色淡", "diagnosis": "肝郁气滞，血虚"}
+    ],
+    "current_prescriptions": ["逍遥丸", "四物汤加减"]
+  },
+  {
+    "id": "pat_003",
+    "name": "王大爷",
+    "age": 68,
+    "gender": "男",
+    "medical_history": ["高血压", "2型糖尿病", "膝骨关节炎"],
+    "allergies": ["磺胺类"],
+    "recent_visits": [
+      {"date": "2026-02-10", "complaint": "膝关节疼痛，上下楼加重", "diagnosis": "肝肾亏虚，寒湿痹阻"},
+      {"date": "2025-12-20", "complaint": "头晕、口干", "diagnosis": "阴虚阳亢"}
+    ],
+    "current_prescriptions": ["独活寄生汤加减", "杞菊地黄丸"]
+  },
+  {
+    "id": "pat_004",
+    "name": "小赵",
+    "age": 5,
+    "gender": "男",
+    "medical_history": ["反复呼吸道感染", "厌食"],
+    "allergies": ["头孢类"],
+    "recent_visits": [
+      {"date": "2026-03-01", "complaint": "咳嗽迁延不愈", "diagnosis": "肺脾气虚，咳嗽"}
+    ],
+    "current_prescriptions": ["玉屏风散加减"]
+  },
+  {
+    "id": "pat_005",
+    "name": "陈女士",
+    "age": 28,
+    "gender": "女",
+    "medical_history": ["痤疮", "便秘"],
+    "allergies": [],
+    "recent_visits": [
+      {"date": "2026-03-15", "complaint": "面部痤疮反复发作，便干", "diagnosis": "肺胃热盛，大肠津亏"}
+    ],
+    "current_prescriptions": ["枇杷清肺饮加减"]
+  },
+  {
+    "id": "pat_006",
+    "name": "刘阿姨",
+    "age": 55,
+    "gender": "女",
+    "medical_history": ["失眠", "更年期综合征"],
+    "allergies": [],
+    "recent_visits": [
+      {"date": "2026-04-02", "complaint": "心烦失眠，潮热汗出", "diagnosis": "心肾不交，阴虚内热"}
+    ],
+    "current_prescriptions": ["天王补心丹合知柏地黄丸加减"]
+  }
+]
